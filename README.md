@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # DevHub
 
 DevHub is a personal developer workspace built with React, Spring Boot, and MySQL.
