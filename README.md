@@ -231,4 +231,4 @@ The main objective of DevHub is to make software development more organized and 
 ## Conclusion
 
 DevHub is a full-stack development project that demonstrates the integration of React.js, Java Spring Boot, REST APIs, JWT authentication, and MySQL to build a practical developer workspace.
->>>>>>> 8434570a96cb5a328d28d0d8e576da241e39048a
+
